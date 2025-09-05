@@ -1,0 +1,78 @@
+/* Card container */
+.card {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 2px 4px 12px rgba(0,0,0,0.1);
+    background-color: #fff;
+    width: 320px; /* 300px image width + 10px padding on each side */
+    margin: 40px auto;
+    padding: 10px 10px 20px 10px;
+    box-sizing: border-box;
+}
+
+/* Name styling */
+.animal-name {
+    text-align: center;
+    margin-bottom: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eaeaea;
+    font-size: 1.5em;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Image styling */
+.animal-image {
+    display: block;
+    margin: 0 auto 12px auto;
+    width: 300px;
+    height: auto;
+    border: 2px solid #bbb;
+    border-radius: 5px;
+    background: #f9f9f9;
+}
+
+/* Animal info box */
+.animal-info {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 12px;
+    background: #fafafa;
+}
+
+/* Interesting fact styling */
+.interesting-fact {
+    font-style: italic;
+    margin-bottom: 10px;
+    font-size: 1em;
+}
+
+/* Details list - remove dots */
+.animal-details {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+/* Bold category labels */
+.label {
+    font-weight: bold;
+}
+
+/* Each list item spacing */
+.animal-details li {
+    margin-bottom: 4px;
+}
+
+/* Description styling */
+.description {
+    margin-top: 8px;
+    font-size: 1em;
+    line-height: 1.4;
+    color: #333;
+}
+
+/* Responsive - prevent card stretching */
+body {
+    background: #eaeaea;
+}
